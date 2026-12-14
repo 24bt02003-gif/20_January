@@ -3,9 +3,113 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title> For my baby Athieah💖 </title>
+	<title>For my baby Athieah💖</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 	<style>
-		*{box-sizing:border-box}body{margin:0;background:#fff9f6;color:#352d3b;font-family:Georgia,serif}.page{min-height:100vh;display:grid;place-items:center;padding:30px 20px}.hero{max-width:860px;text-align:center;padding:clamp(35px,8vw,80px);border:1px solid #f0dce0;border-radius:26px;background:#fff;box-shadow:0 20px 60px #54344812}.eyebrow{font:600 11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#b66c82}h1{font-size:clamp(38px,6.5vw,64px);font-weight:400;line-height:1.08;margin:22px 0}.hero p,.intro{font:16px/1.7 Arial,sans-serif;color:#746d7c}.hero p{max-width:470px;margin:0 auto 28px}.button{border:0;border-radius:30px;padding:14px 24px;background:#b66c82;color:#fff;font:15px Arial,sans-serif;cursor:pointer}.button:hover{background:#98546a}.note{font:12px Arial,sans-serif;color:#a59ba5;margin-top:20px}#destinations{display:none;width:min(1080px,100%)}.heading{text-align:center;margin-bottom:28px}.intro{margin:12px 0 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{overflow:hidden;background:#fff;border:1px solid #f0e5e3;border-radius:18px;box-shadow:0 12px 30px #5434480b}.card img{width:100%;height:195px;display:block;object-fit:cover}.content{padding:19px}.content h3{font-size:24px;font-weight:400;margin:0 0 9px}.content p{font:14px/1.55 Arial,sans-serif;color:#746d7c;min-height:44px}.details{border-top:1px solid #f0e9e7;padding-top:12px;display:grid;gap:8px;font:13px Arial,sans-serif}.details b{color:#a85c73}.card .button{width:100%;margin-top:17px;padding:12px}#response{display:none;text-align:center;margin:24px auto;color:#795165;font:16px Arial,sans-serif}@media(max-width:750px){.cards{grid-template-columns:1fr;max-width:470px;margin:auto}.card img{height:225px}.content p{min-height:0}}
+		*{box-sizing:border-box}
+		body{
+			margin:0;
+			background:radial-gradient(circle at top,#fffdfb 0%,#fff4f2 55%,#fbe9ec 100%);
+			color:#352d3b;
+			font-family:'Cormorant Garamond',Georgia,serif;
+			overflow-x:hidden;
+		}
+		.page{min-height:100vh;display:grid;place-items:center;padding:30px 20px;position:relative;z-index:1}
+		.hero{
+			max-width:860px;
+			text-align:center;
+			padding:clamp(35px,8vw,80px);
+			border:1px solid #f0dce0;
+			border-radius:28px;
+			background:rgba(255,255,255,.94);
+			backdrop-filter:blur(8px);
+			box-shadow:0 24px 65px rgba(84,52,72,.09);
+			animation:fadeUp .7s ease both;
+		}
+		.eyebrow{
+			font:600 11px 'Plus Jakarta Sans',Arial,sans-serif;
+			letter-spacing:.22em;
+			text-transform:uppercase;
+			color:#b66c82;
+		}
+		h1{font-size:clamp(38px,6.5vw,64px);font-weight:500;line-height:1.08;margin:22px 0}
+		.hero p,.intro{font:16px/1.7 'Plus Jakarta Sans',Arial,sans-serif;color:#746d7c}
+		.hero p{max-width:470px;margin:0 auto 28px}
+		.button{
+			border:0;
+			border-radius:30px;
+			padding:14px 24px;
+			background:#b66c82;
+			color:#fff;
+			font:500 15px 'Plus Jakarta Sans',Arial,sans-serif;
+			cursor:pointer;
+			transition:transform .2s ease,background-color .2s ease,box-shadow .2s ease;
+		}
+		.button:hover{background:#98546a;transform:translateY(-2px);box-shadow:0 10px 20px rgba(152,84,106,.22)}
+		.button:active{transform:translateY(0)}
+		.note{font:12px 'Plus Jakarta Sans',Arial,sans-serif;color:#a59ba5;margin-top:20px}
+		#destinations{display:none;width:min(1080px,100%);animation:fadeUp .6s ease both}
+		.heading{text-align:center;margin-bottom:28px}
+		.intro{margin:12px 0 0}
+		.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+		.card{
+			overflow:hidden;
+			background:#fff;
+			border:1px solid #f0e5e3;
+			border-radius:20px;
+			box-shadow:0 12px 30px rgba(84,52,72,.06);
+			transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+		}
+		.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(84,52,72,.12)}
+		.card.selected{border-color:#b66c82;box-shadow:0 20px 42px rgba(182,108,130,.2)}
+		.card img{width:100%;height:195px;display:block;object-fit:cover;transition:transform .4s ease}
+		.card:hover img{transform:scale(1.03)}
+		.content{padding:19px}
+		.content h3{font-size:26px;font-weight:500;margin:0 0 9px}
+		.content p{font:14px/1.55 'Plus Jakarta Sans',Arial,sans-serif;color:#746d7c;min-height:44px}
+		.details{border-top:1px solid #f0e9e7;padding-top:12px;display:grid;gap:8px;font:13px 'Plus Jakarta Sans',Arial,sans-serif}
+		.details b{color:#a85c73}
+		.card .button{width:100%;margin-top:17px;padding:12px}
+		#response{
+			display:none;
+			text-align:center;
+			margin:26px auto 0;
+			padding:14px 22px;
+			max-width:560px;
+			border-radius:16px;
+			background:rgba(255,255,255,.9);
+			border:1px solid #f0dce0;
+			color:#795165;
+			font:500 16px 'Plus Jakarta Sans',Arial,sans-serif;
+			animation:fadeUp .4s ease both;
+		}
+		.floating-heart{
+			position:fixed;
+			bottom:-24px;
+			pointer-events:none;
+			z-index:2;
+			color:#d47d96;
+			animation:floatHeart 1.8s ease-out forwards;
+		}
+		@keyframes fadeUp{
+			from{opacity:0;transform:translateY(14px)}
+			to{opacity:1;transform:translateY(0)}
+		}
+		@keyframes floatHeart{
+			0%{opacity:0;transform:translateY(0) scale(.8)}
+			20%{opacity:.9}
+			100%{opacity:0;transform:translateY(-220px) scale(1.25)}
+		}
+		@media(prefers-reduced-motion:reduce){
+			*{animation:none !important;transition:none !important}
+		}
+		@media(max-width:750px){
+			.cards{grid-template-columns:1fr;max-width:470px;margin:auto}
+			.card img{height:225px}
+			.content p{min-height:0}
+		}
 	</style>
 </head>
 <body>
@@ -29,7 +133,7 @@
 							<span><b>Activity:</b> Game On & boat ride</span>
 							<span><b>Location:</b> The Mines, Seri Kembangan</span>
 						</div>
-						<button class="button" onclick="choose('Game On & Lake Cruise')">Pick this one</button>
+						<button class="button" onclick="choose(this,'Game On & Lake Cruise')">Pick this one</button>
 					</div>
 				</article>
 				<article class="card">
@@ -41,7 +145,7 @@
 							<span><b>Activity:</b> Indoor adventure & games</span>
 							<span><b>Location:</b> Avenue K, Kuala Lumpur</span>
 						</div>
-						<button class="button" onclick="choose('SuperPark KL Adventure')">Pick this one</button>
+						<button class="button" onclick="choose(this,'SuperPark KL Adventure')">Pick this one</button>
 					</div>
 				</article>
 				<article class="card">
@@ -53,7 +157,7 @@
 							<span><b>Activity:</b> Lights, rides & attractions</span>
 							<span><b>Location:</b> i-City, Shah Alam</span>
 						</div>
-						<button class="button" onclick="choose('i-City Lights & Rides')">Pick this one</button>
+						<button class="button" onclick="choose(this,'i-City Lights & Rides')">Pick this one</button>
 					</div>
 				</article>
 			</div>
@@ -61,8 +165,35 @@
 		</section>
 	</main>
 	<script>
-		function showDestinations(){document.getElementById('landing').style.display='none';document.getElementById('destinations').style.display='block';}
-		function choose(destination){const response=document.getElementById('response');response.textContent=`It’s a date! ${destination} it is — I can’t wait to celebrate you ♡`;response.style.display='block';response.scrollIntoView({behavior:'smooth',block:'nearest'});}
+		function showDestinations(){
+			document.getElementById('landing').style.display='none';
+			document.getElementById('destinations').style.display='block';
+		}
+		function spawnHearts(){
+			const symbols=['♡','💖','✨'];
+			for(let i=0;i<10;i++){
+				const el=document.createElement('span');
+				el.className='floating-heart';
+				el.textContent=symbols[i%symbols.length];
+				el.style.left=`${15+Math.random()*70}vw`;
+				el.style.fontSize=`${16+Math.random()*14}px`;
+				el.style.animationDelay=`${Math.random()*0.25}s`;
+				document.body.appendChild(el);
+				setTimeout(()=>el.remove(),2100);
+			}
+		}
+		function choose(btn,destination){
+			document.querySelectorAll('.card').forEach(c=>c.classList.remove('selected'));
+			btn.closest('.card').classList.add('selected');
+			const response=document.getElementById('response');
+			response.textContent=`It’s a date! ${destination} it is — I can’t wait to celebrate you ♡`;
+			response.style.display='block';
+			response.style.animation='none';
+			response.offsetHeight;
+			response.style.animation='fadeUp .4s ease both';
+			spawnHearts();
+			response.scrollIntoView({behavior:'smooth',block:'nearest'});
+		}
 	</script>
 </body>
 </html>
